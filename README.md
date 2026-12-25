@@ -20,6 +20,10 @@ MAME 0.289 as a libretro core, built by the libretro project from commit [`cc989
 
 libretro replaces its nightly builds every day. The copies stay here so that every player gets the same version.
 
+## Livery template
+
+[`insert_coin_livery_template.zip`](https://github.com/FireBall1725/insert-coin-mame/releases/tag/livery-template) is for painting your own arcade cabinet. It holds a layered PSD, the same guides as a PNG, a blank sheet, a one-page guide and a finished livery. It isn't part of MAME, and the licence below doesn't cover it.
+
 ## Licence
 
 MAME as a whole is under the GNU General Public License, version 2 or later. [COPYING](COPYING) has its licence text, and the source archive holds the licence of every part. `Makefile.libretro` in the source archive builds the core.
